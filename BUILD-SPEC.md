@@ -56,7 +56,7 @@ Show current state + "X.X ft below bank top."
 ## Page furniture
 - Web app manifest + apple-touch tags so "Add to Home Screen" works full-screen like an app.
 - Auto-refresh every ~10-15 min; display last-reading timestamp.
-- Location note: "USGS gauge 02234990, ~1.5 mi downstream; displayed depth is an estimate."
+- Disclaimer (location note): "The river level shown is an estimate. It relies on USGS monitoring station 02234990, about 1.5 miles downstream, and we are upstream of it, so the actual level here may be different. Use this page at your own risk. We are not responsible for any injury, loss or damage that results from using it or relying on it."
 - Footer: "Data: USGS (provisional) + NWS. Not an official flood forecast. For emergencies see NWS / Seminole County."
 
 ## Hosting (free, public) — DECIDED
